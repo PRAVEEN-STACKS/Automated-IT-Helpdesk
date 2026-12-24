@@ -171,8 +171,8 @@ The system detects keywords in the ticket title and description to send instant 
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/PRAVEEN-STACKS)
-- LinkedIn: [linkedin.com/in/yourprofile](www.linkedin.com/in/praveen-j-su-a87371315)
+- GitHub: [@PRAVEEN-STACKS](https://github.com/PRAVEEN-STACKS)
+- LinkedIn: [PRAVEEN J SU](www.linkedin.com/in/praveen-j-su-a87371315)
 
 ---
 
